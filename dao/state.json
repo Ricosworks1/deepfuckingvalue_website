@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T22:10:41.783Z",
+  "generatedAt": "2026-12-15T22:10:28.691Z",
   "addresses": {
     "token": "0x92513406F8AE28D83Dfeb401BCb0c9Df9b690f07",
     "dao": "0xFa85F00e72B4EfD4d02BB252CdAE23EeE8294508",
@@ -20,12 +20,12 @@
   },
   "supply": {
     "total": 138840000000,
-    "inPool": 117598109540.78116,
-    "inVesting": 19827625441.988968,
+    "inPool": 117602981228.31625,
+    "inVesting": 19825276309.340565,
     "inTreasury": 491353345.96,
     "inDao": 0,
     "inTimelock": 0,
-    "potentiallyVotable": 1414265017.2298737
+    "potentiallyVotable": 1411742462.3431816
   },
   "treasury": {
     "address": "0xaF786e8cDD7E4390BD629bfDec8f090268FE2934",
@@ -42,6 +42,6 @@
     "threshold": 2,
     "delegate": "0x0000000000000000000000000000000000000000"
   },
-  "price": 0.0001093571205079979,
+  "price": 0.00004622997539134518,
   "proposals": []
 }

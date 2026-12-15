@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-14T22:10:41.167Z",
+  "generatedAt": "2026-12-15T22:10:28.381Z",
   "token": "0x92513406F8AE28D83Dfeb401BCb0c9Df9b690f07",
   "pool": "0x000000000004444c5dc75cB358380D2e3dE08A90",
   "quote": "USDC",
   "venue": "Uniswap V4",
-  "rpcCalls": 70,
+  "rpcCalls": 74,
   "trades": [
     {
       "hash": "0xf917700e70549217dbf72af38fe1e5b853e2bbd5c351bd96f5d19c829693b718",
@@ -635,6 +635,46 @@
       "dfv": 20024418.565331638,
       "usdc": 99.764714,
       "gasUsed": 155497
+    },
+    {
+      "hash": "0xe46462a92c02a0ea9b3b85d1b940b966fb21effde83cf052b91d0067110bcbc7",
+      "block": 26634969,
+      "timestamp": "2026-12-15T10:01:11.000Z",
+      "trader": "0x4bd6300fc61fa86b3d98a73cee89bb54140b45e3",
+      "side": "sell",
+      "dfv": 4877644.840182648,
+      "usdc": 0,
+      "gasUsed": 236261
+    },
+    {
+      "hash": "0x72ef96fc8fb56376931c0ce566875ef9ca7a8173e26eba1824bf09f2057d5959",
+      "block": 26635480,
+      "timestamp": "2026-12-15T11:43:35.000Z",
+      "trader": "0xc57bf2ca2ed5f1db60a5d5be97af5aa13d651b9e",
+      "side": "buy",
+      "dfv": 1212966.1095067642,
+      "usdc": 3.036449,
+      "gasUsed": 401341
+    },
+    {
+      "hash": "0x27335bab080eba380f2b99db9373085a3b8ae972dbf55d4b8e419853f64e6b21",
+      "block": 26635481,
+      "timestamp": "2026-12-15T11:43:47.000Z",
+      "trader": "0x4bddad8237dc173b26f798628426fe4fac7db448",
+      "side": "buy",
+      "dfv": 778759.5602426183,
+      "usdc": 1.951042,
+      "gasUsed": 322452
+    },
+    {
+      "hash": "0xd41009ea93cd3b60b29cf73d042e6bd46f511add6c623e22b569fe7ce26319a1",
+      "block": 26635570,
+      "timestamp": "2026-12-15T12:01:35.000Z",
+      "trader": "0x5fde50805e82c6664c306d428100dcad6519db27",
+      "side": "sell",
+      "dfv": 1985768.3646554162,
+      "usdc": 4.86393,
+      "gasUsed": 361811
     }
   ],
   "liquidity": [
